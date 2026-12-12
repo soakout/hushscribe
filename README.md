@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.soakout.hushscribe"><b>Get it on Google Play</b></a> ·
+  App Store: coming soon ·
   <a href="https://hushscribe.soakout.com">Website</a> ·
   <a href="https://hushscribe.soakout.com/privacy">Privacy</a>
 </p>
@@ -44,7 +45,7 @@ The first 3 transcriptions are free, export included. Then **$7.99 once** for un
 
 ## Requirements
 
-Android 7.0 or later. There is no iPhone version.
+Android 7.0 or later. An iPhone version is coming soon.
 
 ## Feedback
 
