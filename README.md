@@ -53,5 +53,8 @@ Found a bug or want a feature? [Open an issue](../../issues/new). For anything p
 
 ---
 
-Hushscribe is closed source. This repository holds the public issue tracker and release notes.
+Hushscribe is closed source. This repository holds the public issue tracker and release notes, and mirrors the
+two Whisper model files the app downloads (release [models-v1](../../releases/tag/models-v1)), for networks that
+cannot reach Hugging Face.
+This Hushscribe is `com.soakout.hushscribe` on Google Play. Other apps with the same name are not ours.
 Speech recognition uses [whisper.cpp](https://github.com/ggml-org/whisper.cpp) and OpenAI Whisper model weights, both MIT licensed.
